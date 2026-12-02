@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uday AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🤖 Uday AI</h2>
+
+        <button class="new-chat" onclick="newChat()">
+            + New Chat
+        </button>
+
+        <h3>Chat History</h3>
+
+        <div id="historyList"></div>
+
+        <div class="sidebar-footer">
+            Uday AI Assistant
+        </div>
+
+    </aside>
+
+    <!-- Main Chat -->
+    <main class="main">
+
+        <header>
+            <h2>Uday AI</h2>
+            <button id="clearChat" onclick="clearChat()">
+                Clear Chat
+            </button>
+        </header>
+
+        <div id="chatMessages">
+
+            <div class="message ai-message">
+                Hello! Welcome to Uday AI. How can I help you?
+            </div>
+
+        </div>
+
+        <div class="bottom-area">
+
+           
+<div class="input-area">
+
+    <button onclick="startVoice()" title="Voice Input">🎙️</button>
+
+    <input
+        type="text"
+        id="userInput"
+        placeholder="Message Uday AI..."
+        onkeydown="if(event.key === 'Enter') sendMessage()"
+    >
+
+    <button onclick="sendMessage()">➤</button>
+
+</div>
+            <p>Uday AI can make mistakes. Check important information.</p>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
